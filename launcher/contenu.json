@@ -76,6 +76,24 @@
   ],
   "mises_a_jour": [
     {
+      "version": "0.1.40",
+      "date": "26 novembre 2026",
+      "titre": "Astravell s'ouvre : un nouveau monde, façon MMORPG",
+      "points": [
+        "Astravell ouvre ses portes. Au château de Valombre, dans la salle du trône vide, parlez à Aldémar, l'écuyer du Souverain : sa quête « L'Appel du trône vide » vous montre la Fracture, puis il vous mène à Astravell. Vous y créez votre personnage : l'Ordre de l'Aube ou le Pacte des Ombres, et l'une des neuf classes. Votre sac est le même partout : préparez-vous chez vous et partez avec ce que vous voulez (le T5 du Souverain vous avantage au début) ; ce que vous gagnez là-bas rentre avec vous. L'hôtel des ventes, la banque, les échanges et le courrier marchent depuis Astravell.",
+        "Un MMORPG à l'ancienne, du niveau 1 au niveau 60 : sorts et barres de sorts, talents (touche N), journal de quêtes (touche L), fiche du personnage (touche C), maîtres de classe. Des centaines de quêtes, une grande histoire pour chaque faction, des quêtes journalières dans les capitales.",
+        "Treize donjons, à partir de 2 joueurs : plus durs et plus généreux à 3, 4 et 5. Le raid du Cœur de Tirmund se tente dès 2 joueurs. Des boss du monde et des créatures rares rôdent dans les zones.",
+        "Montures dès le niveau 20, montures volantes au niveau 60, maîtres de vol, réputation auprès des cités, métiers jusqu'au rang de Grand maître, arènes et champs de bataille.",
+        "Deux capitales : Clairvalon, la cité de l'Aube, et Gorgerouge, la cité du Pacte, creusée dans un canyon de roche rouge (cascade, ponts de corde, Fort du Seigneur de guerre). Des monuments géants vous attendent au détour des chemins.",
+        "Vos pouvoirs vous suivent : de retour à Valombre, partout (ville, Survie, Ressources, Nether, End, donjons, événements), la touche X (posture de combat) sort la barre de sorts de votre héros d'Astravell. De vrais dégâts contre les monstres, à la mesure de Valombre et qui grandissent avec votre niveau ; X encore pour retrouver votre barre d'objets.",
+        "Toutes les fenêtres du jeu passent en bois sombre et or, façon MMORPG d'autrefois.",
+        "Créatures en 3D : un coup sur la tête, le corps ou l'arrière-train touche enfin, sur toutes les créatures.",
+        "Les cadres du groupe façon MMORPG : à gauche de l'écran, la vie de chacun de vos compagnons ; quand ils jouent leur héros d'Astravell, leur classe, leur niveau et leur mana.",
+        "Le combat entre joueurs se fait dans les arènes, les champs de bataille et les duels : plus dans le monde Survie.",
+        "Le wiki a un nouvel onglet : Échap › Astuces & Tutos › Astravell."
+      ]
+    },
+    {
       "version": "0.1.39",
       "date": "20 novembre 2026",
       "titre": "Carabine refaite, chasse au trésor, quêtes de Garance",
