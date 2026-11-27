@@ -76,12 +76,29 @@
   ],
   "mises_a_jour": [
     {
+      "version": "0.1.41",
+      "date": "27 novembre 2026",
+      "titre": "Astravell : vos premiers retours",
+      "points": [
+        "Vos personnages, à votre choix : deux personnages de la classe que vous voulez, rien n'est imposé. « Supprimer » efface un personnage (tapez « effacer » pour confirmer) ; la place est libre pour un nouveau, qui repart du début. Votre sac et vos Améthines ne bougent pas.",
+        "Manger et boire à Astravell : la touche X fait passer de la barre de sorts à la barre d'objets de Minecraft (nourriture, potions, boissons des aubergistes) ; X encore pour reprendre vos sorts.",
+        "Les quêtes sur la carte : sur la minicarte, la grande carte (M) et la boussole, un « ! » pour une quête à prendre, un « ? » pour une quête à rendre, et un repère là où votre quête continue (le personnage à qui parler, le lieu, les créatures à abattre). La quête suivie reste au bord de la minicarte pour montrer la direction.",
+        "Incanter en marchant : les sorts qui s'incantent ne sont plus coupés quand vous bougez, ni quand on vous frappe. Seuls les sorts qui interrompent les arrêtent.",
+        "La cible : Tab choisit aussi les ennemis à forme humaine, et la créature choisie brille enfin de sa vraie forme.",
+        "Votre arme reste en main : avec la barre de sorts, Q ne la jette plus, et une arme ramassée revient d'elle-même dans sa case.",
+        "Les talents passent sur la touche U (N servait déjà à d'autres mods). Toutes les touches se changent dans Options › Commandes.",
+        "/spawn vous ramène à Valombre depuis Astravell, comme un maître de vol.",
+        "Le Labyrinthe vivant s'explique : en descendant, ce qu'il faut faire ; votre boussole montre le cœur du labyrinthe, et les pierres près du centre se lisent par tous.",
+        "Si votre jeu n'a pas la dernière mise à jour, Aldémar vous le dit : relancez le launcher."
+      ]
+    },
+    {
       "version": "0.1.40",
       "date": "26 novembre 2026",
       "titre": "Astravell s'ouvre : un nouveau monde, façon MMORPG",
       "points": [
         "Astravell ouvre ses portes. Au château de Valombre, dans la salle du trône vide, parlez à Aldémar, l'écuyer du Souverain : sa quête « L'Appel du trône vide » vous montre la Fracture, puis il vous mène à Astravell. Vous y créez votre personnage : l'Ordre de l'Aube ou le Pacte des Ombres, et l'une des neuf classes. Votre sac est le même partout : préparez-vous chez vous et partez avec ce que vous voulez (le T5 du Souverain vous avantage au début) ; ce que vous gagnez là-bas rentre avec vous. L'hôtel des ventes, la banque, les échanges et le courrier marchent depuis Astravell.",
-        "Un MMORPG à l'ancienne, du niveau 1 au niveau 60 : sorts et barres de sorts, talents (touche N), journal de quêtes (touche L), fiche du personnage (touche C), maîtres de classe. Des centaines de quêtes, une grande histoire pour chaque faction, des quêtes journalières dans les capitales.",
+        "Un MMORPG à l'ancienne, du niveau 1 au niveau 60 : sorts et barres de sorts, talents (touche U), journal de quêtes (touche L), fiche du personnage (touche C), maîtres de classe. Des centaines de quêtes, une grande histoire pour chaque faction, des quêtes journalières dans les capitales.",
         "Treize donjons, à partir de 2 joueurs : plus durs et plus généreux à 3, 4 et 5. Le raid du Cœur de Tirmund se tente dès 2 joueurs. Des boss du monde et des créatures rares rôdent dans les zones.",
         "Le Gouffre sans fond : un donjon à étages sans fin, rebâti au hasard à chaque étage, de 1 à 5 joueurs (plus dur à plusieurs), depuis Valombre avec votre équipement ou depuis Astravell en héros (Échap › Quêtes › Les donjons). Un gardien tous les dix étages : la première fois, son Sceau, des Améthines et des titres. Votre progression est gardée.",
         "Montures dès le niveau 20, montures volantes au niveau 60, maîtres de vol, réputation auprès des cités, métiers, arènes et champs de bataille.",
