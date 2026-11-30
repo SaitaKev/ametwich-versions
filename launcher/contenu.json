@@ -76,6 +76,18 @@
   ],
   "mises_a_jour": [
     {
+      "version": "0.1.43",
+      "date": "30 novembre 2026",
+      "titre": "La Forge, des shulkers qui ramassent, et des donjons refaits",
+      "points": [
+        "La Forge : bâtissez-la chez vous et fondez l'équipement dont vous ne vous servez plus. Un sol de briques de 5 sur 3 ; au fond, un haut fourneau entre une brique rouge et un chaudron de lave ; au-dessus, trois briques rouges puis une cheminée de deux briques coiffée d'un feu de camp allumé ; une enclume devant. Clic droit sur le haut fourneau : la fenêtre du creuset. Les pièces d'Astravell rendent des matériaux de métier de leur niveau (lingots, anneaux, cuirs, tissus, bois), parfois une gemme ; l'équipement de Minecraft rend son métal. Un Forgeron en tire davantage. Tout est expliqué dans Échap › Astuces & Tutos.",
+        "La Shulker basique et la Shulker autonome (merci à MagicNona pour l'idée !) : à l'établi, elles ramassent pour vous. Ce que vous ramassez entre d'abord dans celle qui contient déjà le même objet, puis, inventaire plein, dans n'importe laquelle qui a de la place. L'autonome compacte en plus : 9 lingots deviennent un bloc, 9 blés une botte de foin.",
+        "Les donjons d'Astravell refaits : des salles plus grandes, de vraies grottes pour les mines, les cendres, la glace, le sanctuaire, la fosse et les nids, des salles voûtées à piliers pour les cachots, les geôles, la crypte, l'épave, les tertres, les forges et le temple. Les lumières sont accrochées aux murs ou pendues à des chaînes, et les couloirs serpentent.",
+        "Dans les donjons, on passe enfin d'une salle à l'autre : le mur de la salle suivante fermait parfois le couloir. Le sol ne tombe plus dans le vide, et une créature coincée dans un mur ne bloque plus la grille.",
+        "La porte de sortie d'un donjon ne vous éjecte plus en plein combat : il faut s'y appuyer un instant, et jamais juste après avoir reçu un coup."
+      ]
+    },
+    {
       "version": "0.1.42",
       "date": "30 novembre 2026",
       "titre": "Astravell : chaque personnage à part, des combats plus justes, et bien plus",
