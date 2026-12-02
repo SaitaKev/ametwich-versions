@@ -76,6 +76,28 @@
   ],
   "mises_a_jour": [
     {
+      "version": "0.1.44",
+      "date": "2 décembre 2026",
+      "titre": "De nouvelles fenêtres, Clairfont et Brûlecroc, le Gouffre refait, la Bétonnière",
+      "points": [
+        "De nouvelles fenêtres : le menu Échap s'ouvre sur la grand-salle de Valombre, ses onglets reliés de cuir, et la page se tourne comme celle d'un livre. Chaque atelier de métier montre son propre atelier en haut (la forge et son feu, le laboratoire de l'alchimiste, la bibliothèque de l'enchanteur…), la recette s'écrit sur une page de parchemin et l'objet à fabriquer tourne sur son socle. L'Hôtel des ventes a sa halle du marché et son registre. Les animations se coupent dans Échap › Paramètres.",
+        "Astravell : le hameau de Clairfont (Aube) et le kraal de Brûlecroc (Pacte) accueillent les nouveaux venus. Chaque maison est meublée et habitée, les maîtres de classe sont chez eux, dans tout le village, et chacun a son auberge où lier sa Pierre d'Âtre.",
+        "Le Gouffre sans fond refait : de vraies grottes, des voûtes, des cristaux, des bassins et des lanternes, et des couloirs qui serpentent.",
+        "Les fermes qui passent par un portail du Nether marchent avec un seul joueur : restez près de votre portail, l'autre côté reste éveillé. Les créatures qui viennent de passer le portail ne disparaissent plus aussitôt.",
+        "Les nouveaux outils prennent tous les enchantements de Minecraft : à la table d'enchantement, à l'enclume avec un livre, comme les outils ordinaires.",
+        "Mourir pendant une expédition du monde Ressources ne vide plus votre sac : vous gardez vos affaires et votre niveau.",
+        "La Bétonnière : trois pièces à fabriquer à l'établi (le Bâti, le Tambour, le Foyer) et à monter chez vous. Nourrissez son feu d'un bloc de charbon ou d'un seau de lave, remplissez son coffre de sable, de gravier et de colorant (ou de poudre de béton) : la cuve tourne et coule jusqu'à 64 blocs de béton par seconde dans le coffre de sortie. Elle se remplit aussi par des entonnoirs. Tout est expliqué, en images, dans Échap › Astuces & Tutos › Fabriquer.",
+        "Chaque sort des neuf classes a maintenant ses propres sons, tirés de vrais enregistrements : l'incantation, le départ et l'impact. La boule de feu gronde et explose, la glace se brise, les flèches sifflent, les lames tranchent, la foudre tonne, la terre tremble. Merci aux auteurs des sons, cités dans Échap › Astuces & Tutos.",
+        "La barre de sorts sous la main : les touches 1 à 6 lancent vos six premiers sorts, et Alt + 1 à 6 les six suivants. Tant que vous tenez Alt, la moitié droite de la barre s'allume. La deuxième barre : les mêmes touches avec Maj. Vous préférez d'autres touches ? Livre des sorts (P) › Raccourcis.",
+        "Des donjons plus justes : les monstres frappent selon l'écart de niveaux, comme dans la nature d'Astravell. Un héros bien plus fort que le donjon n'y craint presque plus rien, et le poison des araignées s'adoucit sur lui.",
+        "Moins de butin dans les donjons, mais mieux choisi : les monstres ordinaires lâchent rarement une pièce, et les boss donnent leur propre butin. Le « Niveau d'objet » est maintenant proche du niveau de la pièce.",
+        "Les pièces d'ensemble des épaules, des mains et de la taille ont leur dessin, et ne se comparent plus à votre casque.",
+        "Vendre sans vider ses shulkers : le Négociant et les maîtres de métier prennent aussi ce que vous avez dans les shulkers que vous portez sur vous. Fini les allers-retours !",
+        "La Forge a sa fiche illustrée dans Échap › Astuces & Tutos › Fabriquer : la photo, le schéma et la fenêtre, en trois étapes.",
+        "Un personnage effacé ne revient plus sur l'écran des personnages."
+      ]
+    },
+    {
       "version": "0.1.43",
       "date": "30 novembre 2026",
       "titre": "La Forge, des shulkers qui ramassent, et des donjons refaits",
