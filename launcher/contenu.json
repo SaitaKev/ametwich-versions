@@ -76,6 +76,18 @@
   ],
   "mises_a_jour": [
     {
+      "version": "0.1.45",
+      "date": "11 décembre 2026",
+      "titre": "Des donjons plus grands, un wiki qui se lit, la Bétonnière d'un seul tenant",
+      "points": [
+        "Les donjons d'Astravell et le Gouffre sans fond refaits : de grandes salles et des grottes irrégulières, des piliers, des braseros, des lumières posées, des passages qui serpentent d'une salle à l'autre, et un décor au milieu des grottes du Gouffre (colonne, géode d'améthyste, bassin, ruines). Les ennemis attendent en groupes à leur place : approchez-vous ou frappez-en un, et seul son groupe vient. Les boss et gardiens attendent sur leur estrade que vous les affrontiez.",
+        "Le wiki se lit d'un coup d'œil : chaque fiche d'Échap › Astuces & Tutos commence par « En bref », l'essentiel en une phrase, puis quelques points courts, chacun avec son icône. Le texte complet reste là, derrière « Tout lire ».",
+        "Les onglets « Progresser » disent, tranche de 20 niveaux par tranche, ce qui fait monter chaque métier le plus vite.",
+        "La Bétonnière d'un seul tenant : assemblez le Bâti, le Tambour et le Foyer à l'établi, vous obtenez une seule Bétonnière, posée d'un clic. Sa fenêtre : le sable, le gravier et le colorant à gauche, l'onglet du feu au milieu (charbon ou lave), le béton à droite. Accroupi, un clic la reprend entière, avec son contenu et son feu. Les bétonnières déjà montées marchent toujours.",
+        "Sur une grande monture (griffons, vouivres, licornes…), la caméra passe d'elle-même derrière vous et recule pour tout voir. La molette rapproche ou éloigne la vue ; en descendant de selle, vous retrouvez votre vue d'avant."
+      ]
+    },
+    {
       "version": "0.1.44",
       "date": "2 décembre 2026",
       "titre": "De nouvelles fenêtres, Clairfont et Brûlecroc, le Gouffre refait, la Bétonnière",
